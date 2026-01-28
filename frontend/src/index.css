@@ -1,0 +1,192 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 50%, #f0fdfa 100%);
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+  }
+
+  /* Medical-themed background patterns */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+      /* Medical cross pattern */
+      repeating-linear-gradient(90deg,
+        rgba(14, 165, 233, 0.02) 0px,
+        transparent 1px,
+        transparent 40px,
+        rgba(14, 165, 233, 0.02) 41px),
+      repeating-linear-gradient(0deg,
+        rgba(14, 165, 233, 0.02) 0px,
+        transparent 1px,
+        transparent 40px,
+        rgba(14, 165, 233, 0.02) 41px),
+      /* DNA helix pattern */
+      radial-gradient(circle at 20% 50%,
+        rgba(16, 185, 129, 0.03) 0%,
+        transparent 50%),
+      radial-gradient(circle at 80% 50%,
+        rgba(20, 184, 166, 0.03) 0%,
+        transparent 50%);
+    pointer-events: none;
+    z-index: 0;
+  }
+
+  /* Animated floating medical elements */
+  body::after {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image:
+      radial-gradient(circle at 10% 20%, rgba(14, 165, 233, 0.08) 0%, transparent 20%),
+      radial-gradient(circle at 90% 80%, rgba(16, 185, 129, 0.08) 0%, transparent 20%),
+      radial-gradient(circle at 50% 50%, rgba(20, 184, 166, 0.06) 0%, transparent 25%);
+    animation: floatBackground 20s ease-in-out infinite;
+    pointer-events: none;
+    z-index: 0;
+  }
+}
+
+@layer utilities {
+  .bg-size-200 {
+    background-size: 200% 100%;
+  }
+
+  /* Medical-themed gradient backgrounds */
+  .bg-gradient-medical {
+    background: linear-gradient(135deg,
+        rgba(240, 249, 255, 0.9) 0%,
+        rgba(224, 242, 254, 0.9) 50%,
+        rgba(240, 253, 250, 0.9) 100%);
+  }
+
+  /* Animated gradient mesh */
+  .bg-gradient-mesh {
+    background:
+      radial-gradient(at 0% 0%, rgba(14, 165, 233, 0.15) 0px, transparent 50%),
+      radial-gradient(at 100% 0%, rgba(16, 185, 129, 0.15) 0px, transparent 50%),
+      radial-gradient(at 100% 100%, rgba(20, 184, 166, 0.15) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(59, 130, 246, 0.15) 0px, transparent 50%);
+    animation: meshAnimation 15s ease-in-out infinite;
+  }
+
+  /* Heartbeat line effect */
+  .bg-heartbeat {
+    position: relative;
+    overflow: hidden;
+  }
+
+  .bg-heartbeat::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 200%;
+    height: 100%;
+    background: linear-gradient(90deg,
+        transparent 0%,
+        rgba(14, 165, 233, 0.05) 25%,
+        rgba(16, 185, 129, 0.05) 50%,
+        rgba(20, 184, 166, 0.05) 75%,
+        transparent 100%);
+    animation: heartbeat 3s ease-in-out infinite;
+    pointer-events: none;
+  }
+}
+
+/* Keyframe Animations */
+@keyframes floatBackground {
+
+  0%,
+  100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 1;
+  }
+
+  25% {
+    transform: translate(5%, 5%) scale(1.05);
+    opacity: 0.8;
+  }
+
+  50% {
+    transform: translate(-5%, 10%) scale(1.1);
+    opacity: 0.9;
+  }
+
+  75% {
+    transform: translate(5%, -5%) scale(1.05);
+    opacity: 0.8;
+  }
+}
+
+@keyframes meshAnimation {
+
+  0%,
+  100% {
+    background-position: 0% 0%, 100% 0%, 100% 100%, 0% 100%;
+  }
+
+  25% {
+    background-position: 10% 10%, 90% 10%, 90% 90%, 10% 90%;
+  }
+
+  50% {
+    background-position: 20% 0%, 80% 20%, 100% 80%, 0% 100%;
+  }
+
+  75% {
+    background-position: 10% 10%, 90% 10%, 90% 90%, 10% 90%;
+  }
+}
+
+@keyframes heartbeat {
+  0% {
+    left: -100%;
+  }
+
+  100% {
+    left: 100%;
+  }
+}
+
+/* Particle effect for medical theme */
+@keyframes float-particle {
+
+  0%,
+  100% {
+    transform: translateY(0) translateX(0);
+    opacity: 0.3;
+  }
+
+  50% {
+    transform: translateY(-20px) translateX(10px);
+    opacity: 0.6;
+  }
+}
+
+/* Pulse animation for health-related elements */
+@keyframes pulse-health {
+
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4);
+  }
+
+  50% {
+    box-shadow: 0 0 0 20px rgba(16, 185, 129, 0);
+  }
+}

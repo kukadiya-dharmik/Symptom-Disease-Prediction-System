@@ -1,0 +1,129 @@
+{
+  "symptoms": [
+    {
+      "id": 0,
+      "canonical_name": "fever",
+      "synonyms": ["high temperature", "hot body", "pyrexia", "elevated temperature", "febrile", "temperature", "hot", "burning"]
+    },
+    {
+      "id": 1,
+      "canonical_name": "headache",
+      "synonyms": ["head pain", "migraine", "cephalalgia", "head ache", "ache in head", "pain in head"]
+    },
+    {
+      "id": 2,
+      "canonical_name": "cough",
+      "synonyms": ["coughing", "dry cough", "wet cough", "persistent cough", "hacking"]
+    },
+    {
+      "id": 3,
+      "canonical_name": "fatigue",
+      "synonyms": ["tiredness", "exhaustion", "weakness", "lethargy", "tired", "weak", "no energy", "lack of energy"]
+    },
+    {
+      "id": 4,
+      "canonical_name": "nausea",
+      "synonyms": ["feeling sick", "queasiness", "upset stomach", "sick feeling", "want to vomit", "feel like throwing up"]
+    },
+    {
+      "id": 5,
+      "canonical_name": "vomiting",
+      "synonyms": ["throwing up", "puking", "emesis", "vomit", "sick", "being sick"]
+    },
+    {
+      "id": 6,
+      "canonical_name": "diarrhea",
+      "synonyms": ["loose stools", "watery stools", "frequent bowel movements", "upset stomach", "runs", "loose motions"]
+    },
+    {
+      "id": 7,
+      "canonical_name": "abdominal_pain",
+      "synonyms": ["stomach pain", "belly pain", "stomach ache", "abdominal cramps", "tummy pain", "pain in stomach"]
+    },
+    {
+      "id": 8,
+      "canonical_name": "chest_pain",
+      "synonyms": ["pain in chest", "chest discomfort", "thoracic pain", "chest tightness", "tight chest"]
+    },
+    {
+      "id": 9,
+      "canonical_name": "shortness_of_breath",
+      "synonyms": ["breathlessness", "difficulty breathing", "dyspnea", "cant breathe", "breathing problem", "hard to breathe"]
+    },
+    {
+      "id": 10,
+      "canonical_name": "sore_throat",
+      "synonyms": ["throat pain", "painful throat", "pharyngitis", "scratchy throat", "irritated throat"]
+    },
+    {
+      "id": 11,
+      "canonical_name": "runny_nose",
+      "synonyms": ["nasal discharge", "rhinorrhea", "nose running", "drippy nose", "nasal drip"]
+    },
+    {
+      "id": 12,
+      "canonical_name": "sneezing",
+      "synonyms": ["sneeze", "sneezes", "frequent sneezing"]
+    },
+    {
+      "id": 13,
+      "canonical_name": "body_ache",
+      "synonyms": ["muscle pain", "myalgia", "body pain", "aching muscles", "sore muscles", "muscle ache"]
+    },
+    {
+      "id": 14,
+      "canonical_name": "joint_pain",
+      "synonyms": ["arthralgia", "joint ache", "painful joints", "aching joints", "joint stiffness"]
+    },
+    {
+      "id": 15,
+      "canonical_name": "chills",
+      "synonyms": ["shivering", "feeling cold", "shivers", "rigors", "cold sensation"]
+    },
+    {
+      "id": 16,
+      "canonical_name": "sweating",
+      "synonyms": ["perspiration", "night sweats", "excessive sweating", "sweaty", "profuse sweating"]
+    },
+    {
+      "id": 17,
+      "canonical_name": "dizziness",
+      "synonyms": ["lightheadedness", "vertigo", "feeling faint", "unsteady", "spinning sensation"]
+    },
+    {
+      "id": 18,
+      "canonical_name": "rash",
+      "synonyms": ["skin rash", "skin eruption", "red spots", "skin irritation", "bumps on skin"]
+    },
+    {
+      "id": 19,
+      "canonical_name": "loss_of_appetite",
+      "synonyms": ["no appetite", "anorexia", "dont want to eat", "reduced appetite", "not hungry"]
+    },
+    {
+      "id": 20,
+      "canonical_name": "weight_loss",
+      "synonyms": ["losing weight", "unintentional weight loss", "getting thinner", "loss of weight"]
+    },
+    {
+      "id": 21,
+      "canonical_name": "insomnia",
+      "synonyms": ["sleeplessness", "cant sleep", "difficulty sleeping", "unable to sleep", "sleep problems"]
+    },
+    {
+      "id": 22,
+      "canonical_name": "anxiety",
+      "synonyms": ["nervousness", "worry", "anxious feeling", "restlessness", "feeling anxious"]
+    },
+    {
+      "id": 23,
+      "canonical_name": "depression",
+      "synonyms": ["sadness", "low mood", "feeling depressed", "melancholy", "feeling down"]
+    },
+    {
+      "id": 24,
+      "canonical_name": "confusion",
+      "synonyms": ["disorientation", "mental fog", "brain fog", "confused state", "difficulty thinking"]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+    "diseases": [
+        {
+            "id": 0,
+            "name": "Common Cold",
+            "description": "Viral upper respiratory tract infection",
+            "severity": "mild"
+        },
+        {
+            "id": 1,
+            "name": "Influenza",
+            "description": "Viral infection affecting the respiratory system",
+            "severity": "moderate"
+        },
+        {
+            "id": 2,
+            "name": "COVID-19",
+            "description": "Coronavirus disease caused by SARS-CoV-2",
+            "severity": "moderate"
+        },
+        {
+            "id": 3,
+            "name": "Gastroenteritis",
+            "description": "Inflammation of the stomach and intestines",
+            "severity": "moderate"
+        },
+        {
+            "id": 4,
+            "name": "Migraine",
+            "description": "Severe recurring headache disorder",
+            "severity": "moderate"
+        },
+        {
+            "id": 5,
+            "name": "Pneumonia",
+            "description": "Lung infection causing inflammation",
+            "severity": "severe"
+        },
+        {
+            "id": 6,
+            "name": "Bronchitis",
+            "description": "Inflammation of the bronchial tubes",
+            "severity": "moderate"
+        },
+        {
+            "id": 7,
+            "name": "Anxiety Disorder",
+            "description": "Mental health condition characterized by excessive worry",
+            "severity": "moderate"
+        },
+        {
+            "id": 8,
+            "name": "Depression",
+            "description": "Mental health disorder causing persistent sadness",
+            "severity": "moderate"
+        },
+        {
+            "id": 9,
+            "name": "Allergic Rhinitis",
+            "description": "Allergic reaction affecting the nose",
+            "severity": "mild"
+        }
+    ]
+}
